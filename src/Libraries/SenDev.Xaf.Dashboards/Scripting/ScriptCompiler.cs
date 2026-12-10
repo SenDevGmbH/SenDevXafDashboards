@@ -1,5 +1,4 @@
 ﻿using System;
-using System.Collections;
 using System.Collections.Concurrent;
 using System.Collections.Generic;
 using System.Data;
@@ -31,7 +30,7 @@ namespace SenDev.Xaf.Dashboards.Scripting
 			MetadataReference.CreateFromFile(typeof(Enumerable).Assembly.Location),
 			MetadataReference.CreateFromFile(typeof(CriteriaOperator).Assembly.Location),
 			MetadataReference.CreateFromFile(typeof(IDataReader).Assembly.Location),
-			MetadataReference.CreateFromFile(typeof(BitArray).Assembly.Location),
+			MetadataReference.CreateFromFile(Path.Combine(Path.GetDirectoryName(typeof(object).Assembly.Location), "System.Collections.dll")),
 			MetadataReference.CreateFromFile(typeof(Queryable).Assembly.Location)
 		};
 
