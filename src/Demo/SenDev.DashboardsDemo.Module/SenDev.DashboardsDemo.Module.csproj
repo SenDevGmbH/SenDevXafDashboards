@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
 	<PropertyGroup>
-		<TargetFrameworks>net8.0</TargetFrameworks>
+		<TargetFrameworks>net10.0</TargetFrameworks>
 		<GenerateAssemblyCompanyAttribute>false</GenerateAssemblyCompanyAttribute>
 		<GenerateAssemblyFileVersionAttribute>false</GenerateAssemblyFileVersionAttribute>
 		<GenerateAssemblyVersionAttribute>false</GenerateAssemblyVersionAttribute>
@@ -53,7 +53,6 @@
     <PackageReference Include="DevExpress.ExpressApp.Xpo" />
     <PackageReference Include="DevExpress.Persistent.BaseImpl.Xpo" />
     <PackageReference Include="DevExpress.ExpressApp.Dashboards" />
-    <PackageReference Include="System.Net.Http" />
     <PackageReference Include="System.ServiceModel.Primitives" />
 	  <PackageReference Include="CsvHelper" />
     <PackageReference Include="System.ServiceModel.Http" />
@@ -97,4 +96,4 @@
   <ItemGroup>
     <Folder Include="Properties\" />
   </ItemGroup>
-</Project>
+</Project>

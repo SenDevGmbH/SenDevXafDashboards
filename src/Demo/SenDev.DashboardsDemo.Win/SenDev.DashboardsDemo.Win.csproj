@@ -10,7 +10,7 @@
     <ApplicationIcon>ExpressApp.ico</ApplicationIcon>
     <ApplicationRevision>0</ApplicationRevision>
     <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
-    <TargetFramework>net8.0-windows</TargetFramework>
+    <TargetFramework>net10.0-windows</TargetFramework>
     <UseWindowsForms>true</UseWindowsForms>
     <IsPackable>false</IsPackable>
     <EnableWindowsTargeting>true</EnableWindowsTargeting>
@@ -55,7 +55,6 @@
     <PackageReference Include="DevExpress.Persistent.BaseImpl.Xpo" />
     <PackageReference Include="DevExpress.Printing.Core" />
     <PackageReference Include="DevExpress.Data" />
-    <PackageReference Include="System.ValueTuple" />
     <PackageReference Include="System.Configuration.ConfigurationManager" />
     <PackageReference Include="Microsoft.Data.SqlClient" />
     <PackageReference Include="System.ServiceModel.Primitives" /> 
@@ -91,4 +90,4 @@
   <Target Name="AfterBuild">
   </Target>
   -->
-</Project>
+</Project>

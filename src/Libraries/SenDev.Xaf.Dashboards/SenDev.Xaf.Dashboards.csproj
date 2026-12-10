@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
 	<PropertyGroup>
-		<TargetFramework>net8.0</TargetFramework>
+		<TargetFramework>net10.0</TargetFramework>
 		<Deterministic>false</Deterministic>
 		<EnableDefaultEmbeddedResourceItems>false</EnableDefaultEmbeddedResourceItems>
 		<PackageDescription>SenDev XAF Dashboards platform agnostic module</PackageDescription>
@@ -58,7 +58,6 @@
 		<PackageReference Include="Microsoft.CodeAnalysis" />
 	    <PackageReference Include="Microsoft.CodeAnalysis.CSharp.Scripting" />
 
-		<PackageReference Include="Microsoft.CSharp" />
 	</ItemGroup>
 
 	<ItemGroup>
@@ -88,4 +87,4 @@
 		<EmbeddedResource Include="Images\ExpressAppLogo.png" />
 	</ItemGroup>
 	<Target Name="NuGetPack" AfterTargets="NuGet" DependsOnTargets="Pack" />
-</Project>
+</Project>

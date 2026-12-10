@@ -1,4 +1,5 @@
-﻿using DevExpress.DataAccess.UI.Wizard.Views;
+﻿using System.ComponentModel;
+using DevExpress.DataAccess.UI.Wizard.Views;
 using DevExpress.ExpressApp;
 using DevExpress.ExpressApp.Win.Layout;
 using SenDev.Xaf.Dashboards.Win.BusinessObjects;
@@ -24,10 +25,12 @@ namespace SenDev.Xaf.Dashboards.Win.DataSourceWizard
 		}
 
 
+		[DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
 		public ScriptDashboardWizardParameters WizardParameters
 		{
 			get; set;
 		}
+		[DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
 		public IObjectSpace ObjectSpace
 		{
 			get; set;

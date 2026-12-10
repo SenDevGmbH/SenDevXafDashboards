@@ -1,6 +1,6 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk.Web">
   <PropertyGroup>
-    <TargetFramework>net8.0</TargetFramework>
+    <TargetFramework>net10.0</TargetFramework>
     <Deterministic>false</Deterministic>
     <AssemblyVersion>1.0.0</AssemblyVersion>
     <Configurations>Debug;Release;EasyTest</Configurations>
@@ -47,4 +47,4 @@
     </ProjectReference>
 
   </ItemGroup>
-</Project>
+</Project>
